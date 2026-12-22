@@ -1,6 +1,6 @@
 <p>
   <a href="https://github.com/sakshitech04">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=sakshitech04&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220612502%3Fu%3Db0dd472dda4e74512814bd744afb0e393e5bd75d%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=sakshitech04&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220612502%3Fu%3Db0dd472dda4e74512814bd744afb0e393e5bd75d%26v%3D4&amp;mode=light" alt="sakshitech04 — Architectural Blueprint CAD" width="100%"></picture>
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=sakshitech04&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220612502%3Fu%3Db0dd472dda4e74512814bd744afb0e393e5bd75d%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=sakshitech04&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F220612502%3Fu%3Db0dd472dda4e74512814bd744afb0e393e5bd75d%26v%3D4&amp;mode=light" alt="sakshitech04 —" width="100%"></picture>
   </a>
 </p>
 
@@ -26,4 +26,4 @@
   <a href="https://github.com/sakshitech04"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=sakshitech04&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=sakshitech04&amp;skin=blueprint-cad&amp;mode=light" alt="sakshitech04's contribution space shooter" width="100%"></picture></a>
 </p>
 
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sakshitech04">GitSkins</a></sub>
+<sub> <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=sakshitech04"></a></sub>
